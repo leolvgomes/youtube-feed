@@ -1,0 +1,157 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #0f0f0f;
+    }
+
+    .header {
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      background: #fff;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .header-left {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .header-logo {
+      height: 25px;
+    }
+
+    .search-bar {
+      flex: 1;
+      max-width: 550px;
+      display: flex;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-right: none;
+      border-radius: 20px 0 0 20px;
+    }
+
+    .search-btn {
+      padding: 10px 20px;
+      border: 1px solid #ccc;
+      background: #eee;
+      border-radius: 0 20px 20px 0;
+      cursor: pointer;
+    }
+
+    .header-right {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 60px;
+      left: 0;
+      width: 200px;
+      height: calc(100vh - 60px);
+      background: #fff;
+      padding-top: 15px;
+      border-right: 1px solid #ddd;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 10px;
+    }
+
+    .sidebar li {
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    .sidebar li:hover {
+      background: #f0f0f0;
+    }
+
+    .main-content {
+      margin-left: 200px;
+      padding: 90px 30px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+    }
+
+    .video-card {
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .thumbnail {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .video-info {
+      margin-top: 10px;
+      display: flex;
+      gap: 12px;
+    }
+
+    .channel-pic {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .video-details h3 {
+      font-size: 16px;
+      line-height: 20px;
+      margin-bottom: 4px;
+    }
+
+    .video-details p {
+      font-size: 14px;
+      color: #606060;
+      line-height: 18px;
+    }
+
+    @media (max-width: 1200px) {
+      .main-content {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .main-content {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .sidebar {
+        display: none;
+      }
+      .main-content {
+        margin-left: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .main-content {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
